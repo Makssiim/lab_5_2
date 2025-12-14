@@ -1,0 +1,4 @@
+﻿  UnitTest5_2.cpp
+C:\Users\maksi\source\repos\lab_5_2\UnitTest5_2\UnitTest5_2.cpp(6,10): error C1083: Cannot open include file: '../Lab5_2/lab5_2.cpp': No such file or directory
+  (compiling source file '/UnitTest5_2.cpp')
+  
